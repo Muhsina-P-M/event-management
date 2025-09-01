@@ -1,0 +1,323 @@
+*{
+    font-family:Arial, Helvetica, sans-serif;
+    margin: 0px; /*remove browser generated margin*/
+    padding: 0px; /*remove browser generated padding*/
+}
+
+#container{
+    width: 100%;
+    height: 100vh; /*viewport height - related to device*/
+    position: relative;
+}
+
+#navbar{
+    display: flex; /*place the child tags in one line*/
+    width: 90%;
+    margin-left: 100px;
+    justify-content: space-between; /*to provide spacing between child tag*/
+    align-items: center; /*place the child tag to vertically center*/
+    text-decoration: none;
+}
+
+#logo{
+    width: 200px;
+}
+
+.list-items{
+    list-style: none;
+    display: inline-block;
+    margin-right: 50px;
+}
+
+li a{
+    color: black;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+li a:hover{
+    color: rgb(146, 3, 3);
+}
+
+/* home */
+
+.card1{
+    width: 90%px;
+    height: 300px;
+    background-color: rgba(165, 61, 61, 0.651);
+    padding: 10px;
+    margin: 20px;
+    border: 5px solid color orange;
+    border-radius: 20px;
+}
+
+.title-name{
+    text-align: center;
+}
+.title-name h1{
+    font-size: 4rem;
+    margin-right: 40%;
+    margin-top: 5%;
+}
+.title-name span{
+    font-size: 3rem;
+    margin-right: 40%;
+    color: white;
+}
+.title-name h4{
+    margin-left: 30%;
+}
+
+/* about */
+
+#about{
+    margin: 8% 5%;
+}
+.heading{
+    color: #000000;
+    text-align: center;
+    font-size: 2rem;
+}
+
+
+.ab-details p{
+    font-size: 25px;
+    text-align: justify;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+/* services */
+
+.facilities{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(185, 91, 91);
+    color: #000000;
+    padding: 40px;
+    text-align: center;
+    border: 5px solid color orange;
+    border-radius: 20px;
+}
+
+.facilities h2{
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    
+}
+
+.card{
+    background-color: #6b2121;
+    padding: 40px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: left;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+.card img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h3{
+    color: #fff;
+    margin-top: 15px;
+}
+
+.card p{
+    color: #ddd;
+}
+
+.card a{
+    color: #ffcc00;
+    text-decoration: none;
+    font-weight: bold;
+}
+.card:hover{
+    transform: scale(1.10);
+}
+/* gallery */
+
+.ex-gallery{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(185, 91, 91);
+    color: #000000;
+    padding: 40px;
+    flex-wrap: wrap;
+    text-align: center;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.ex-gallery h2{
+    font-size: 3rem;
+    margin-bottom: 40px;
+}
+.ex-gallery img{
+    width: 300px;
+    height: 200px;
+    border: 2px solid #8b2525;
+    border-radius: 13px;
+    box-shadow: 4px 7px 7px 0px #00000042;
+    cursor: pointer;
+    margin: 10px;
+    transition: 400ms;
+}
+.ex-gallery img:hover{
+    transform: scale(1.20);
+}
+
+/* contact */
+#card3{
+    width: 90%px;
+    height: 800px;
+    background-color: rgb(185, 91, 91);
+    padding: 50px 50px;
+    margin: 20px;
+    border: 5px solid color orange;
+    border-radius: 20px;
+}
+.hea{
+    color: #000000;
+    text-align: center;
+    font-size: 2rem;
+}
+.hea-p{
+    width: 60%;
+    font-size: 20px;
+    text-align: justify;
+    font-family: 'Times New Roman', Times, serif;
+    margin-left: 10%;
+}
+
+#callnow{
+    background-color: rgb(114, 33, 33);
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;;
+}
+
+#Whatsapp{
+    background-color: rgb(114, 33, 33);
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+.form-section{
+    flex: 1;
+    min-width: 300px;
+    padding: 20px;
+}
+
+form input, form textarea{
+    width: 50%;
+    padding: 12px ;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+form textarea{
+    height: 100px;
+    resize: none;
+}
+form button{
+    width: 10%;
+    padding: 10px 20px;
+    background-color: rgb(114, 33, 33);
+    color: rgb(0, 0, 0);
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover{
+    border-color: #ffffff;
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+
+.icon-set{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2%;
+    padding: 10px 0px;
+}
+.icons{
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 50%;
+    margin: 10px;
+}
+.icons a{
+    color: black;
+}
+.icons a:hover{
+    color: rgb(255, 255, 255);
+}
+.icons:hover i{
+    animation: shake 0.75s;
+}
+
+@keyframes shake{
+    20%{
+        transform: rotate(15deg);
+    }
+    30%{
+        transform: rotate(-15deg);
+    }
+    40%{
+        transform: rotate(15deg);
+    }
+    50%{
+        transform: rotate(-15deg);
+    }
+}
+.footer-section{
+    flex: 1 1 220px;
+    margin: 20px;
+}
+.footer-section h3{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 16px;
+    border-bottom: 1px solid #000000;
+    padding-bottom: 8px;
+}
+.footer-section p{
+    text-align: center;
+    cursor: pointer;
+}
+.footer-bottom{
+    text-align: center;
+    font-size: 16px;
+    cursor: pointer;
+}
+.footer-copyright{
+    text-align: center;
+    font-size: 16px;
+    cursor: pointer;
+}
+.header{
+    background: rgb(65, 65, 65);
+}
